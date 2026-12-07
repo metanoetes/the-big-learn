@@ -98,8 +98,37 @@ wrong pairing is worse than no translation.
 
 | Book | Tier | Year | Form | English source | License | Status |
 |---|---|---|---|---|---|---|
-| Sunzi Bingfa 孙子兵法 | B | c. 500 BCE | strategy-treatise | ChineseNotes | CC BY 4.0 | deferred (not yet v1) |
+| Sunzi Bingfa 孙子兵法 | B | c. 500 BCE | strategy-treatise | Lionel Giles, 1910 | public domain | **v1** — see Sunzi section below. |
 | Sanguo Yanyi 三国演义 | B | c. 1400 CE | prose-fiction | Brewitt-Taylor, 1925 (prose) + GLM (poems) | see below | **v1** — see Sanguo section below. |
+
+### Sunzi Bingfa — v1 (Giles 1910)
+
+The Chinese text came in via ctext.org. The English seeded here is **Lionel
+Giles, *The Art of War* (1910)**, public domain, taken from the proofread
+en.wikisource transcription (`The Art of War (Giles)/<chapter>`), not from
+Project Gutenberg #132: Gutenberg inlines Giles' ~460 critical notes into the
+body, frequently mid-sentence, and they cannot be stripped without sometimes
+cutting the translation itself. The wikisource pages keep the notes in the
+footnote apparatus, so the canon comes out clean.
+
+Because the corpus's reading units were ingested before any translation was
+seeded, each unit's English was attached by aligning Giles' text to the
+existing per-unit English (a lightly modernised Giles paraphrase that already
+sat in `generated_annotation.layers.translation_en`, since replaced as the
+reader's source by `canonical_translations[]`). The cut between unit N and N+1
+lands on the last source word unit N matched, so the chapter's English is
+covered contiguously — no word dropped, no word duplicated, each unit carrying
+verbatim Giles for its own stretch. Alignment is verified per chapter
+(`covered.split() == text.split()`); five units carry hand-verified anchors
+where the pre-existing English was itself displaced (ch. III § 1-2 boundary,
+ch. V indirect/direct boundary, ch. VII 《军政》, and ch. IX's two leaked units).
+
+Known limitation: that pre-existing English layer is **still displaced** at
+ch. IX units 8-9 — its wording lags two verses behind the Chinese (unit 8
+carries what belongs to unit 9). The reader no longer shows it, but the field
+is left in place rather than silently rewritten; the shipped translation there
+follows the Chinese, not the stale layer.
+
 
 ## Primers · 蒙学
 
