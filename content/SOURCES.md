@@ -93,6 +93,35 @@ wrong pairing is worse than no translation.
 | Book | Tier | Year | Chinese text source | English translator | License |
 |---|---|---|---|---|---|
 | Daodejing 道德经 | S | c. 400 BCE | ctext.org | James Legge, 1891 | public domain |
+| Zhuangzi 庄子 | A | c. 300 BCE | zh.wikisource (莊子) | Lionel Giles, 1889 | public domain — **partial: 内篇 1-7 only**, see Zhuangzi section below |
+
+### Zhuangzi — v1-partial (inner chapters, Giles 1889)
+
+Chinese text: zh.wikisource `莊子/<chapter>` pages (traditional, proofread at
+100%), converted to simplified with OpenCC `t2s` to match the rest of the
+corpus. Only the seven 内篇 (inner chapters) are ingested; 外篇 and 雜篇 are
+not, and the catalog says so.
+
+English: **Lionel Giles, *Chuang Tzŭ* (1889)**, public domain, from the
+en.wikisource transcription. This is not the corpus's usual Legge, and the
+reason is the same one that governs the Shi Jing: the license-clean copy is the
+only one that can be fetched. Legge's version (SBE vols 39-40, 1891) exists
+here only as uncorrected Internet Archive OCR — unusable without a
+proofreading pass — and ctext.org, which hosts a clean Legge, forbids automated
+retrieval. Giles is complete (all 33 chapters; we ship the first 7) and
+readable, but he paraphrases and occasionally pads, so he is named in the
+catalog rather than presented as neutral.
+
+Alignment method: Giles re-breaks paragraphs, so the mapping is paragraph-level
+— each Chinese paragraph was matched (by reading, per chapter) to the
+contiguous run of Giles sentences that translates it, with every English
+sentence used exactly once and in order. Inside a paragraph the English is then
+distributed over the Chinese sentences by relative length, so a unit's English
+carries its own paragraph's text and can drift by at most one clause *within
+that paragraph* — never across a paragraph boundary. Where Giles has no
+counterpart for a Chinese sentence (he compresses and skips), the sentence
+ships with no translation rather than carrying its neighbour's English; those
+gaps are counted in the build report.
 
 ## Secular
 
