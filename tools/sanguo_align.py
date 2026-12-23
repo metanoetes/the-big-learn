@@ -41,10 +41,10 @@ import sys
 import time
 import unicodedata
 from pathlib import Path
-from typing import Iterable
+from typing import TYPE_CHECKING, Iterable
 
-import requests
-from bs4 import BeautifulSoup
+if TYPE_CHECKING:
+    import requests
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -84,6 +84,8 @@ def clean_translation_text(text: str) -> str:
 
 
 def build_session() -> requests.Session:
+    import requests
+
     session = requests.Session()
     session.headers["User-Agent"] = "Mozilla/5.0 (compatible; the-big-learn-sanguo-aligner/1.0)"
     return session
@@ -98,6 +100,8 @@ def rate_limited_get(
     state_attr: str | None = None,
     max_attempts: int = 5,
 ) -> requests.Response:
+    import requests
+
     response = requests.Response()
     for _ in range(max_attempts):
         if state_attr:
@@ -150,6 +154,8 @@ def fetch_sanguo_html(session: requests.Session, order: int, *, refresh: bool) -
 
 
 def parse_sanguo_english_paragraphs(html: str, order: int) -> list[str]:
+    from bs4 import BeautifulSoup
+
     soup = BeautifulSoup(html, "html.parser")
     main = soup.find(id="mw-content-text")
     if main is None:

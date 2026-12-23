@@ -15,15 +15,15 @@
     "start": "next start -p 3100"
   },
   "dependencies": {
-    "next": "16.2.11",
+    "next": "16.5.3",
     "react": "19.2.7",
     "react-dom": "19.2.7"
   },
   "overrides": {
     "next": {
-      "postcss": "8.5.19"
+      "postcss": "8.5.35"
     },
-    "sharp": "0.35.3"
+    "sharp": "0.35.6"
   },
   "devDependencies": {
     "@playwright/test": "^1.61.1",
