@@ -64,8 +64,6 @@
           "suó",
           "shǔ",
           "",
-          "",
-          "",
           "xiàn",
           "sù",
           "bào",
@@ -80,7 +78,7 @@
         "pinyin_source": "pypinyin + tone-sandhi + classical-overrides (with classical override)",
         "source_block_chunk": 1,
         "source_block_order": 1,
-        "text": "绝圣弃智，民利百倍；绝仁弃义，民复孝慈；绝巧弃利，盗贼无有。此三者以为文不足，故令有所属 ﹕ 见素抱朴，少私寡欲。",
+        "text": "绝圣弃智，民利百倍；绝仁弃义，民复孝慈；绝巧弃利，盗贼无有。此三者以为文不足，故令有所属：见素抱朴，少私寡欲。",
         "word_spans": [
           {
             "end": 1,
@@ -339,12 +337,28 @@
             "word": "属"
           },
           {
+            "end": 46,
+            "gloss": null,
+            "pinyin": null,
+            "source": "char",
+            "start": 45,
+            "word": "见"
+          },
+          {
+            "end": 47,
+            "gloss": null,
+            "pinyin": null,
+            "source": "char",
+            "start": 46,
+            "word": "素"
+          },
+          {
             "end": 48,
             "gloss": null,
             "pinyin": null,
             "source": "char",
             "start": 47,
-            "word": "见"
+            "word": "抱"
           },
           {
             "end": 49,
@@ -352,15 +366,7 @@
             "pinyin": null,
             "source": "char",
             "start": 48,
-            "word": "素"
-          },
-          {
-            "end": 50,
-            "gloss": null,
-            "pinyin": null,
-            "source": "char",
-            "start": 49,
-            "word": "抱"
+            "word": "朴"
           },
           {
             "end": 51,
@@ -368,7 +374,15 @@
             "pinyin": null,
             "source": "char",
             "start": 50,
-            "word": "朴"
+            "word": "少"
+          },
+          {
+            "end": 52,
+            "gloss": null,
+            "pinyin": null,
+            "source": "char",
+            "start": 51,
+            "word": "私"
           },
           {
             "end": 53,
@@ -376,7 +390,7 @@
             "pinyin": null,
             "source": "char",
             "start": 52,
-            "word": "少"
+            "word": "寡"
           },
           {
             "end": 54,
@@ -384,22 +398,6 @@
             "pinyin": null,
             "source": "char",
             "start": 53,
-            "word": "私"
-          },
-          {
-            "end": 55,
-            "gloss": null,
-            "pinyin": null,
-            "source": "char",
-            "start": 54,
-            "word": "寡"
-          },
-          {
-            "end": 56,
-            "gloss": null,
-            "pinyin": null,
-            "source": "char",
-            "start": 55,
             "word": "欲"
           }
         ]
